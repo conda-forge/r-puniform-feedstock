@@ -4,7 +4,7 @@
 
 package:
   name: r-puniform
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: fed1a0c126a51e3b5f7e49ffd62a8475d686cf787cee34a866967830343378a7
 
 build:
-  number: 1
+  number: 2
 
   rpaths:
     - lib/R/lib/
